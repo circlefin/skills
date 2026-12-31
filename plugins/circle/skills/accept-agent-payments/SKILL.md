@@ -64,6 +64,7 @@ Read:
 - `https://developers.circle.com/gateway-nanopayments/supported-networks`
 - `https://developers.circle.com/agent-stack/agent-marketplace/get-listed`
 - `https://agents.circle.com/services`
+- For the buyer-side x402 flow on Base: `https://www.base.org/guides/pay-for-apis-with-x402`
 
 Current seller docs use Arc Testnet in examples and the middleware can discover supported networks. Do not hardcode `BASE`, `MATIC`, Polygon, or Arc from memory; use the docs, 402 `accepts[]`, and CLI hints.
 

@@ -30,7 +30,7 @@ A payment from an existing Gateway balance takes <500ms on any chain. What diffe
 - **Eco** (`--method eco`) skips the finality wait: it takes vanilla USDC on BASE, ARB, or OP and lands on Arc (domain 26) in ~30s for a small fee. Pay that balance with `--chain ARC`.
 - **ETH** (domain 0) is slow too (a direct deposit waits for Ethereum finality); prefer paying ETH sellers with vanilla USDC. If the CLI rejects a chain for a Gateway deposit or withdraw, its error lists the chains it supports.
 - **MONAD** is a CLI chain with no Gateway domain in the CLI; pay Monad sellers with vanilla USDC.
-- For vanilla x402, distinguish block inclusion from finality: the block interval is 200 ms on [Base](https://docs.base.org/upgrades/denim/200ms-blocks), ~0.5s on Arc, ~5s on Polygon, and ~12s on Ethereum. These intervals are not end-to-end payment times or Gateway deposit readiness estimates.
+- For vanilla x402, distinguish block inclusion from finality: the block interval is [200 ms](https://docs.base.org/upgrades/denim/200ms-blocks) on [Base](https://www.base.org), ~0.5s on Arc, ~5s on Polygon, and ~12s on Ethereum. These intervals are not end-to-end payment times or Gateway deposit readiness estimates. For Base buyer-flow details and spend limits, see [Pay for APIs with x402](https://www.base.org/guides/pay-for-apis-with-x402).
 
 **Seller chains the CLI can't pay on yet:** Sonic, Sei, HyperEVM, World Chain, and Solana. A seller may list them in `accepts[]`, and Gateway supports some of them, but the CLI has no `--chain` value for them. Skip those entries and pay on a CLI chain the seller also accepts, or search for another provider.
 
